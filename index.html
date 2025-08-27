@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TDS SOFTWARE - Yenilikçi ve ölçeklenebilir dijital çözümler sunan teknoloji odaklı yazılım geliştirme şirketi. Özel yazılım geliştirme, bulut çözümleri ve kurumsal platformlar.">
+    <meta name="keywords" content="yazılım geliştirme, mobil uygulama, web uygulama, bulut çözümleri, FinTech, dijital bankacılık">
+    <meta name="author" content="TDS SOFTWARE">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="TDS SOFTWARE - Yenilikçi Yazılım Çözümleri">
+    <meta property="og:description" content="Teknoloji odaklı yazılım geliştirme şirketi olarak yenilikçi ve ölçeklenebilir dijital çözümler sunuyoruz.">
+    <meta property="og:image" content="/images/tds-logo.png">
+    <meta property="og:url" content="https://tdssoftware.com">
+    <link rel="canonical" href="https://tdssoftware.com">
+    <title>TDS SOFTWARE - Innovative Software Solutions</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Critical CSS inline -->
+    <style>
+        /* Critical CSS for initial render */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; visibility: hidden; opacity: 0; transition: opacity 0.3s ease; }
+        .navbar { position: sticky; top: 0; z-index: 9999; background: rgba(255,255,255,0.98); box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; height: 70px; }
+        .logo-img { height: 80px; width: auto; display: block; margin: 5px 0; }
+        .hero { background: linear-gradient(135deg, #f8f8f8 0%, #ffffff 100%); padding: 120px 0 80px; min-height: 100vh; display: flex; align-items: center; }
+    </style>
+    
+    <!-- Preload main CSS -->
+    <link rel="preload" href="assets/css/core/styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/css/core/styles.css"></noscript>
+    
+    <!-- Page-specific CSS -->
+    <link rel="stylesheet" href="assets/css/pages/home.css">
+    
+    <!-- Browser-specific Fixes -->
+    <link rel="stylesheet" href="assets/css/browsers/safari.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/css/browsers/firefox.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/css/browsers/edge.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="assets/css/browsers/safari.css">
+<link rel="stylesheet" href="assets/css/browsers/firefox.css">
+<link rel="stylesheet" href="assets/css/browsers/edge.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Ana menü">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" aria-label="TDS SOFTWARE Ana Sayfa">
+                    <img src="assets/images/TDS Company Profile July25.pdf-image-000.png" alt="TDS SOFTWARE Logo" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-menu" role="menubar">
+                <li class="nav-item" role="none">
+                    <a href="index.html" class="nav-link active" role="menuitem" aria-current="page">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/services.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/team.html" class="nav-link">Our Team</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/clients.html" class="nav-link">Clients</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/domain.html" class="nav-link">Domain</a>
+                </li>
+                <li class="nav-item">
+                    <a href="pages/contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <button class="hamburger" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1>Innovative Software Solutions</h1>
+                <p>We develop smart, scalable software solutions that will make your business stand out in the digital world.</p>
+                <div class="hero-buttons">
+                    <a href="pages/about.html" class="btn btn-primary">Learn More</a>
+                    <a href="pages/contact.html" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <div class="hero-graphic">
+                    <i class="fas fa-code"></i>
+                    <i class="fas fa-mobile-alt"></i>
+                    <i class="fas fa-cloud"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Summary Section -->
+    <section class="about-summary">
+        <div class="container">
+            <div class="about-intro">
+                <div class="about-content" data-aos="fade-right">
+                    <div class="section-header">
+                        <h2>About Us</h2>
+                        <p>TDS SOFTWARE, as a technology-driven software development company, delivers innovative and scalable digital solutions.</p>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="about-cards">
+                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be a leading catalyst for digital transformation, empowering businesses through smart, scalable software solutions.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To bridge business needs with cutting-edge technology, providing expert guidance from concept to execution.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Expert Team</h3>
+                    <p>We successfully complete your projects with our experienced team of professionals.</p>
+                </div>
+            </div>
+            <div class="about-more" data-aos="fade-up">
+                <a href="pages/about.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Summary Section -->
+    <section class="services-summary">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Services</h2>
+                <p>We make your business stand out in the digital world with comprehensive software solutions.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Custom Software Development</h3>
+                    <p>User-friendly and scalable web, mobile and desktop applications that are fully compatible with your business processes.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Modern, high-performance and user-friendly mobile applications for iOS and Android platforms.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Transformation</h3>
+                    <p>Migration to cloud environments with CI/CD process setup and operational automation.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Enterprise Integration</h3>
+                    <p>Solutions that integrate with existing systems and optimize data flow.</p>
+                </div>
+            </div>
+            <div class="services-more" data-aos="fade-up">
+                <a href="pages/services.html" class="btn btn-outline">All Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Domain Knowledge Section -->
+    <section class="domains-summary">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Expertise Areas</h2>
+                <p>Deep expertise in financial technologies and digital banking areas.</p>
+            </div>
+            <div class="domains-grid">
+                <div class="domain-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="domain-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>FinTech / E-Money</h3>
+                    <p>Solutions that reshape traditional financial services through digital innovation.</p>
+                </div>
+                <div class="domain-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="domain-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Insurance</h3>
+                    <p>Pension and life insurance products that help secure individuals' financial futures.</p>
+                </div>
+                <div class="domain-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="domain-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Digital Banking</h3>
+                    <p>Seamless delivery of financial services via web and mobile platforms.</p>
+                </div>
+                <div class="domain-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="domain-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Loyalty Programs</h3>
+                    <p>Design and implementation of customer loyalty programs to increase customer engagement.</p>
+                </div>
+            </div>
+            <div class="domains-more" data-aos="fade-up">
+                <a href="pages/domain.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Summary Section -->
+    <section class="clients-summary">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Key Clients</h2>
+                <p>We are the preferred choice of major institutions with our reliable solutions.</p>
+            </div>
+            <div class="clients-grid">
+                <div class="client-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="client-logo">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Garanti BBVA</h3>
+                    <p>TAMİ Project - FinTech Application Support</p>
+                </div>
+                <div class="client-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="client-logo">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>AgeSa</h3>
+                    <p>Bankasurans - Online & Call Center Operations</p>
+                </div>
+                <div class="client-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="client-logo">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Turkcell</h3>
+                    <p>Paycell - FinTech Application Support</p>
+                </div>
+                <div class="client-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="client-logo">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>ING</h3>
+                    <p>Java-Microservice Transformation Project Support</p>
+                </div>
+            </div>
+            <div class="clients-more" data-aos="fade-up">
+                <a href="pages/clients.html" class="btn btn-outline">All Our Clients</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Summary Section -->
+    <section class="team-summary">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our Team</h2>
+                <p>We successfully complete your projects with our experienced and expert team.</p>
+            </div>
+            <div class="team-stats">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Technical Architects</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Project Managers</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">Developers</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Business Partners</div>
+                </div>
+            </div>
+            <div class="team-more" data-aos="fade-up">
+                <a href="pages/team.html" class="btn btn-outline">Meet Our Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Summary Section -->
+    <section class="contact-summary">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Contact Us</h2>
+                <p>Contact us to discuss your projects.</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Phone</h3>
+                        <p>+90 (554) 963 96 18</p>
+                    </div>
+                </div>
+                <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <p>info@tdssoftwarefze.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-more" data-aos="fade-up">
+                <a href="pages/contact.html" class="btn btn-primary">Detailed Contact</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TDS SOFTWARE</h3>
+                    <p>Technology-driven software development company committed to delivering innovative and scalable digital solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                                                <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/services.html">Services</a></li>
+                        <li><a href="pages/team.html">Our Team</a></li>
+                        <li><a href="pages/clients.html">Clients</a></li>
+                        <li><a href="pages/domain.html">Domain</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-phone"></i> +90 (554) 963 96 18</p>
+                    <p><i class="fas fa-envelope"></i> info@tdssoftwarefze.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TDS SOFTWARE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- FOUC Prevention Script -->
+    <script>
+        // Show body after CSS is loaded
+        window.addEventListener('load', function() {
+            document.body.style.visibility = 'visible';
+            document.body.style.opacity = '1';
+        });
+        
+        // Fallback - show body after a short delay even if load event doesn't fire
+        setTimeout(function() {
+            document.body.style.visibility = 'visible';
+            document.body.style.opacity = '1';
+        }, 100);
+    </script>
+    
+    <!-- Custom JavaScript -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "tds-software-website",
+  "version": "1.0.0",
+  "description": "TDS SOFTWARE website",
+  "scripts": {
+    "build:css": "cleancss -o styles/dist/styles.min.css styles.css"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2"
+  }
+}

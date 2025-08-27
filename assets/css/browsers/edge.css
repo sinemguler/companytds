@@ -1,0 +1,30 @@
+/* Edge-specific fixes */
+@supports (-ms-ime-align: auto) {
+    /* Fix for grid layout */
+    .hero-container,
+    .services-grid,
+    .team-stats {
+        display: -ms-grid;
+        -ms-grid-columns: 1fr 1fr;
+    }
+
+    /* Fix for flexbox gap */
+    .nav-menu > * + * {
+        margin-left: 2rem;
+    }
+
+    /* Fix for object-fit */
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        -o-object-fit: cover;
+        object-fit: cover;
+    }
+
+    /* Fix for CSS variables */
+    :root {
+        --primary-color: #1e3a8a;
+        --secondary-color: #3b82f6;
+        --accent-color: #f59e0b;
+    }
+}
